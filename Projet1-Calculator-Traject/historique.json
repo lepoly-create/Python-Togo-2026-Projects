@@ -1,0 +1,18 @@
+[
+    {
+        "transport": "taxi",
+        "distance": 15.0,
+        "heure": 11.666666666666666,
+        "prix_base": 1700.0,
+        "prix_final": 1700,
+        "est_pointe": false
+    },
+    {
+        "transport": "taxi",
+        "distance": 12.0,
+        "heure": 8.0,
+        "prix_base": 1400.0,
+        "prix_final": 1750,
+        "est_pointe": true
+    }
+]
