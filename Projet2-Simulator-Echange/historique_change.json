@@ -1,0 +1,107 @@
+[
+    {
+        "devise": "EUR",
+        "montant_fcfa": 250.0,
+        "montant_brut": 0.38112080004878346,
+        "montant_net": 0.3773095920482956,
+        "taux": 655.96
+    },
+    {
+        "devise": "EUR",
+        "montant_fcfa": 25000.0,
+        "montant_brut": 38.112080004878344,
+        "montant_net": 37.73095920482956,
+        "taux": 655.96
+    },
+    {
+        "devise": "USD",
+        "montant_fcfa": 1000.0,
+        "montant_brut": 1.7912800487228173,
+        "montant_net": 1.773367248235589,
+        "taux": 558.26
+    },
+    {
+        "devise": "NGN",
+        "montant_fcfa": 27000.0,
+        "montant_brut": 73871.40902872776,
+        "montant_net": 73132.69493844049,
+        "taux": 0.3655
+    },
+    {
+        "devise": "CAD",
+        "montant_fcfa": 15000.0,
+        "montant_brut": 36.800785083415114,
+        "montant_net": 36.43277723258096,
+        "taux": 407.6
+    },
+    {
+        "devise": "EUR",
+        "montant_fcfa": 15000.0,
+        "montant_brut": 9839353.109754378,
+        "montant_net": 9740959.578656834,
+        "taux": 0.0015244904652450722
+    },
+    {
+        "devise": "EUR",
+        "montant_fcfa": 30000.0,
+        "montant_brut": 19678706.219508756,
+        "montant_net": 19481919.157313667,
+        "taux": 0.0015244904652450722
+    },
+    {
+        "devise": "EUR",
+        "montant_fcfa": 30000.0,
+        "montant_brut": 19678706.219508756,
+        "montant_net": 19481919.157313667,
+        "taux": 0.0015244904652450722
+    },
+    {
+        "devise": "EUR",
+        "montant_fcfa": 30000.0,
+        "montant_brut": 45.73471395735217,
+        "montant_net": 45.27736681777865,
+        "taux": 655.9568739836252
+    },
+    {
+        "devise": "EUR",
+        "montant_fcfa": 30000.0,
+        "montant_brut": 45.73471395735217,
+        "montant_net": 45.27736681777865,
+        "taux": 655.9568739836252
+    },
+    {
+        "devise": "EUR",
+        "montant_fcfa": 35000.0,
+        "montant_brut": 53.35716628357753,
+        "montant_net": 52.82359462074175,
+        "taux": 655.9568739836252
+    },
+    {
+        "devise": "EUR",
+        "montant_fcfa": 40000.0,
+        "montant_brut": 60.97932800780535,
+        "montant_net": 60.3695347277273,
+        "taux": 655.96
+    },
+    {
+        "devise": "EUR",
+        "montant_fcfa": 50000.0,
+        "montant_brut": 76.22416000975669,
+        "montant_net": 75.46191840965912,
+        "taux": 655.96
+    },
+    {
+        "devise": "EUR",
+        "montant_fcfa": 50500.0,
+        "montant_brut": 76.98640160985425,
+        "montant_net": 76.21653759375572,
+        "taux": 655.96
+    },
+    {
+        "devise": "USD",
+        "montant_fcfa": 50000.0,
+        "montant_brut": 89.5637969203886,
+        "montant_net": 88.66815895118471,
+        "taux": 558.261281
+    }
+]
