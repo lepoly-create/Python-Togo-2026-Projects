@@ -46,5 +46,37 @@
         "prix_base": 1200.0,
         "prix_final": 1500,
         "est_pointe": true
+    },
+    {
+        "transport": "zemidjan",
+        "distance": 25.0,
+        "heure": 13.4,
+        "prix_base": 2025.0,
+        "prix_final": 2025,
+        "est_pointe": false
+    },
+    {
+        "transport": "taxi",
+        "distance": 20.0,
+        "heure": 13.0,
+        "prix_base": 2200.0,
+        "prix_final": 2750,
+        "est_pointe": true
+    },
+    {
+        "transport": "taxi",
+        "distance": 20.0,
+        "heure": 13.5,
+        "prix_base": 2200.0,
+        "prix_final": 2200,
+        "est_pointe": false
+    },
+    {
+        "transport": "zemidjan",
+        "distance": 20.0,
+        "heure": 8.0,
+        "prix_base": 1650.0,
+        "prix_final": 1900,
+        "est_pointe": true
     }
 ]

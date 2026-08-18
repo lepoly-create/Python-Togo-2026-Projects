@@ -103,5 +103,26 @@
         "montant_brut": 89.5637969203886,
         "montant_net": 88.66815895118471,
         "taux": 558.261281
+    },
+    {
+        "devise": "EUR",
+        "montant_fcfa": 1000.0,
+        "montant_brut": 1.5244832001951338,
+        "montant_net": 1.5092383681931825,
+        "taux": 655.96
+    },
+    {
+        "devise": "EUR",
+        "montant_fcfa": 50000.0,
+        "montant_brut": 76.22416000975669,
+        "montant_net": 75.46191840965912,
+        "taux": 655.96
+    },
+    {
+        "devise": "EUR",
+        "montant_fcfa": 50000.0,
+        "montant_brut": 76.22452326225361,
+        "montant_net": 75.46227802963108,
+        "taux": 655.9568739836252
     }
 ]

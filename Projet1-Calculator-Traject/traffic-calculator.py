@@ -1,6 +1,10 @@
 from datetime import datetime
 import json
 
+from rich.console import Console
+from rich.table import Table
+
+
 class SortieMomentanee(Exception):
     pass
 
@@ -62,7 +66,7 @@ def demander_heure():
         if saisie == "q":
             raise SortieMomentanee()
         try:
-            if (':' in saisie and ':' in saisie[2]):
+            if (':' in saisie and ':' in saisie[2] or ':' in saisie[1]):
                 parties = saisie.split(':')
                 heures = float(parties[0])
                 minutes = float(parties[1])
@@ -138,6 +142,64 @@ def calculer_prix(transport, distance, heure):
 
 
 # 4. AFFICHAGE
+def historique_style(historique):
+    if not historique:
+        print("\nAucun trajet enregistré.")
+        return
+
+    console = Console()
+    table = Table(title="Historique des Trajets", style="bright_blue")
+
+    table.add_column("N°", style="cyan", no_wrap=True, width=4)
+    table.add_column("Transport", style="green", width=12)
+    table.add_column("Distance (km)", justify="right", style="yellow", width=12)
+    table.add_column("Heure", justify="right", style="magenta", width=10)
+    table.add_column("Prix final", justify="right", style="white", width=15)
+    table.add_column("Majoration", justify="center", style="red", width=12)
+
+    couleurs_transport = {
+        "zemidjan": "yellow",
+        "taxi": "green"
+    }
+
+    noms_transport = {
+        "zemidjan": "Zemidjan",
+        "taxi": "Taxi"
+    }
+
+
+    for i, trajet in enumerate(historique, 1):
+        transport = trajet['transport']
+        couleur = couleurs_transport.get(transport, "white")
+        nom_affichable = noms_transport.get(transport, transport)
+
+        # Statut de la majoration
+        statut_majoration = "OUI" if trajet.get('est_pointe', False) else "NON"
+
+        table.add_row(
+            str(i),
+            f"[{couleur}]{nom_affichable}[/{couleur}]",
+            f"{trajet['distance']:.1f}",
+            f"{trajet['heure']:.2f}h",
+            f"{trajet['prix_final']:,.0f} FCFA",
+            statut_majoration
+        )
+
+
+    total = sum(trajet['prix_final'] for trajet in historique)
+    total_km_parcourue = sum(trajet['distance'] for trajet in historique)
+    table.add_section()
+    table.add_row(
+        "",
+        "[bold]Total[/bold]",
+        f"[bold]{total_km_parcourue} Km[/bold]",
+        "",
+        f"[bold]{total:,.0f} FCFA[/bold]",
+        ""
+    )
+
+    console.print(table)
+
 
 def afficher_recap(transport, distance, heure, prix_base, prix_final, est_pointe):
 
@@ -206,13 +268,7 @@ def main():
             sauvegarder_historique(historique)
 
         elif choix_menu == "2":
-            if not historique:
-                print("\nAucun trajet enregistré pour le moment.")
-            else:
-                print("\nHISTORIQUE DES TRAJETS :")
-                for i, trajet in enumerate(historique, 1):
-                    print(
-                        f"{i}. {trajet['transport']} - {trajet['distance']}km à {trajet['heure']:.2f}h entriane une somme de {trajet['prix_final']:,.2f} FCFA")
+            historique_style(historique)
 
         else:
             print("Option invalide. Veuillez choisir 1, 2 ou 3.")
