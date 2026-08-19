@@ -3,7 +3,7 @@
 > Projet2 final du Challenge 30 Days of Python 2026 – PyCon Togo
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
-![Status](https://img.shields.io/badge/Status-Terminé-brightgreen)
+![Status](https://img.shields.io/badge/Status-Partiel@Terminé-brightgreen)
 ![API](https://img.shields.io/badge/API-Taux%20directs-green)
 ![Rich](https://img.shields.io/badge/UI-Rich-orange)
 
@@ -81,6 +81,10 @@ mais nous remarquons brievement que les montrants net des deux modes n'ont pas d
 A présent, voila un peu l'Historique de nos échanges jusqu'a lors :
 ![sixieme affichage ](screen-demo/screen6.png)
 
+### NB: 
+Ce projet ne s'est pas réelement ou totalement terminé suivant son CDC car il me faut l'intégrer
+comme une application web et la je dois implémenter les fonctionnalités de 
+FastAPI , ce que j'ai pas réalisé
 
 ## Auteur
 

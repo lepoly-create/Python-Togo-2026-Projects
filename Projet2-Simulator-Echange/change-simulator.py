@@ -200,7 +200,7 @@ def afficher_recap(devise, montant_fcfa, montant_brut, montant_net, taux_utilise
     print(f"Taux de change  : 1 {devise} = {taux_utilises[devise]:.2f} FCFA")
     print("-" * 50)
     print(f"Montant brut    : {montant_brut:.2f} {devise}")
-    print(f"Frais de change     : {round((montant_brut * FRAIS_DE_CHANGE) , 2) } {devise}")
+    print(f"Frais de change : {round((montant_brut * FRAIS_DE_CHANGE) , 2) } {devise}")
     print(f"Montant net     : {montant_net:.2f} {devise}  (montant reçu)")
     print("=" * 50 + "\n")
 

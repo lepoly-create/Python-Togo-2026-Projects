@@ -42,7 +42,7 @@ cd Projet1-Calculator-Traject
 python traffic_calculator.py
 
 ``` 
-## Captures d'écran
+## Mode Demo + Captures d'écran 
 
 Ici nous choissons 1 pour calculer le trajet , ensuite nous saisissons le nom du moyen de transport
 et la distance a parcourue
@@ -64,7 +64,7 @@ la bibliotheque nommée `rich`  de python .
 NB: pour quitter momentanément ou vous etes bloqué dans le terminal n'hésitez pas a entrer q suivi de la touche ENTER pour sortir ...
 
 
-## 👤 Auteur
+## Auteur
 
 **Nom complet :** AMEGADJIN Komlan Josue
 
